@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whiteboard App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div id="toolbar">
+        <input type="color" id="colorPicker">
+        <input type="range" id="brushSize" min="1" max="50" value="5">
+        <button id="clearBtn">Clear</button>
+        <button id="eraser">Erase</button>
+        <button id="undoBtn">Undo</button>
+        <button id="redoBtn">Redo</button>
+        <button id="saveBtn">Save</button>
+        <button id="loadBtn">Load</button>
+        <button id="rectBtn">Rectangle</button>
+        <button id="lineBtn">Line</button>
+        <button id="circleBtn">Circle</button>
+        <button id="brushBtn">Brush</button>
+
+
+</div>
+<canvas id="board"></canvas>
+<script src="script.js"></script>
+
+
+<div class="tool-group">
+    <button id="brushBtn">Brush</button>
+    <button id="eraser">Erase</button>
+</div>
+
+<div class="tool-group">
+    <button id="rectBtn">Rectangle</button>
+    <button id="lineBtn">Line</button>
+    <button id="circleBtn">Circle</button>
+</div>
+
+<div class="tool-group">
+    <button id="undoBtn">Undo</button>
+    <button id="redoBtn">Redo</button>
+</div>
+
+</body>
+</html>
